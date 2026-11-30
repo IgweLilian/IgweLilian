@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi there, I'm Igwe Lilian  👋
 
-<!--
-**IgweLilian/IgweLilian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Customer Support & Operations Specialist based in **EMEA (WAT)**, experienced in high-volume customer care, issue troubleshooting, order tracking, and async cross-functional collaboration.
 
-Here are some ideas to get you started:
+#### What I Bring to Support Teams
+* **High-Volume Resolution:** Handled **50+ daily inquiries** (up to **150/day** during peak periods) across messaging and email with a **~96% resolution rate**.
+* **Autonomous Troubleshooting:** Resolved **~98% of order and delivery issues within 24 hours** without escalation while flagging recurring problems.
+* **Process & Accuracy:** Processed **300+ weekly orders** with a **~95% error reduction** by auditing details before fulfillment and maintaining clear status records.
+* **Async & Cross-Team Coordination:** Worked closely with internal team members and kept customers proactively updated on open cases and timelines.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### How I Work Best
+* Clear, thorough written communication across channels
+* Structured tracking, documentation, and root-cause spot-checking
+* Adapting quickly to new tools, workflows, and fast-paced environments
+
+📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/lilianigwe) 
